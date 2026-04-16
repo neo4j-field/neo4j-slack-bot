@@ -204,3 +204,19 @@ The bot uses Socket Mode - no public URL or ngrok needed.
 **`ModuleNotFoundError`**
 - Make sure your virtual environment is activated: `source .venv/bin/activate`
 - Re-run `pip install -r requirements.txt`
+
+---
+
+## References
+
+**Neo4j**
+- [Neo4j Aura Agent - Developer Guide](https://neo4j.com/developer/genai-ecosystem/aura-agent/)
+- [Neo4j Aura Docs](https://neo4j.com/docs/aura/)
+- [Neo4j Graph Data Science (GDS)](https://neo4j.com/docs/graph-data-science/current/)
+- [Neo4j Aura Console](https://console.neo4j.io)
+
+**Slack**
+- [Slack API Docs](https://api.slack.com)
+- [Slack Bolt Python SDK](https://slack.dev/bolt-python/concepts)
+- [Socket Mode](https://api.slack.com/apis/socket-mode)
+- [App Manifest Reference](https://api.slack.com/reference/manifests)
