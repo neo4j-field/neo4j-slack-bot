@@ -7,9 +7,6 @@ A Slack bot that lets your team chat with a Neo4j graph database in natural lang
 ![Neo4j Slack Bot in action](Slack_Neo4j_Bot.gif)
 
 ```
-You:      How many employees are in New York?
-Bot:      There are 12 employees located in New York.
-
 You:      Who are the key bridges between departments?
 Bot:      Based on betweenness centrality, Alice Chen and Bob Kumar connect ...
 ```
@@ -32,7 +29,7 @@ Slack (DM or @mention)
   Neo4j Graph Database        ← Your data
 ```
 
-The Neo4j Agent is an AI-powered service that translates natural language to Cypher, executes it against your graph, and returns a human-readable answer. No Claude API key needed - the intelligence is built into the agent.
+The Neo4j Agent is an AI-powered service that translates natural language to Cypher, executes it against your graph, and returns a human-readable answer. No LLM API key needed - the intelligence is built into the agent.
 
 ---
 
