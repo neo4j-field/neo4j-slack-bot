@@ -217,6 +217,3 @@ The bot uses Socket Mode - no public URL or ngrok needed.
 
 **Slack**
 - [Slack API Docs](https://api.slack.com)
-- [Slack Bolt Python SDK](https://slack.dev/bolt-python/concepts)
-- [Socket Mode](https://api.slack.com/apis/socket-mode)
-- [App Manifest Reference](https://api.slack.com/reference/manifests)
