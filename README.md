@@ -2,6 +2,8 @@
 
 A Slack bot that lets your team chat with a Neo4j graph database in natural language. Ask questions in plain English — the bot translates them into Cypher queries and returns results directly in Slack.
 
+![Neo4j Slack Bot in action](Slack_Neo4j_Bot.gif)
+
 ```
 You:      How many employees are in New York?
 Bot:      There are 12 employees located in New York.
@@ -9,6 +11,8 @@ Bot:      There are 12 employees located in New York.
 You:      Who are the key bridges between departments?
 Bot:      Based on betweenness centrality, Alice Chen and Bob Kumar connect ...
 ```
+
+![Screenshot](Neo4j_Slack_Bot.png)
 
 ## Architecture
 
