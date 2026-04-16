@@ -37,6 +37,16 @@ def get_token() -> str:
     return _token
 
 
+def to_slack(text: str) -> str:
+    """Convert standard Markdown to Slack mrkdwn format."""
+    import re
+    # Headings → bold
+    text = re.sub(r"^#{1,3} (.+)$", r"*\1*", text, flags=re.MULTILINE)
+    # **bold** → *bold*
+    text = re.sub(r"\*\*(.+?)\*\*", r"*\1*", text)
+    return text
+
+
 def ask_neo4j(question: str) -> str:
     resp = requests.post(
         INVOKE_URL,
@@ -50,7 +60,7 @@ def ask_neo4j(question: str) -> str:
     # Extract the final text answer from the content blocks
     for block in reversed(data.get("content", [])):
         if block.get("type") == "text":
-            return block["text"]
+            return to_slack(block["text"])
 
     return "No answer returned from the graph agent."
 
