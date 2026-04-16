@@ -1,6 +1,6 @@
 # Neo4j Agent Slack Bot
 
-A Slack bot that lets your team chat with a Neo4j graph database in natural language. Ask questions in plain English — the bot translates them into Cypher queries and returns results directly in Slack.
+A Slack bot that lets your team chat with a Neo4j graph database in natural language. Ask questions in plain English - the bot translates them into Cypher queries and returns results directly in Slack.
 
 ![Neo4j Slack Bot in action](Slack_Neo4j_Bot.gif)
 
@@ -30,7 +30,7 @@ Slack (DM or @mention)
   Neo4j Graph Database        ← Your data
 ```
 
-The Neo4j Agent is an AI-powered service that translates natural language to Cypher, executes it against your graph, and returns a human-readable answer. No Claude API key needed — the intelligence is built into the agent.
+The Neo4j Agent is an AI-powered service that translates natural language to Cypher, executes it against your graph, and returns a human-readable answer. No Claude API key needed - the intelligence is built into the agent.
 
 ---
 
@@ -44,7 +44,7 @@ The Neo4j Agent is an AI-powered service that translates natural language to Cyp
 
 ---
 
-## Step 1 — Create the Slack App
+## Step 1 - Create the Slack App
 
 1. Go to [api.slack.com/apps](https://api.slack.com/apps) → **Create New App** → **From a manifest**
 2. Select your workspace and paste the manifest below:
@@ -98,18 +98,18 @@ settings:
 
 ---
 
-## Step 2 — Configure your Neo4j Agent
+## Step 2 - Configure your Neo4j Agent
 
 1. Log in to [console.neo4j.io](https://console.neo4j.io)
 2. Navigate to your project → **Agents**
 3. Create or select a Graph Agent connected to your database
 4. From the agent settings, copy:
-   - **Invoke URL** — looks like `https://api.neo4j.io/v2beta1/organizations/.../agents/.../invoke`
-   - **Client ID** and **Client Secret** — used for OAuth2 authentication
+   - **Invoke URL** - looks like `https://api.neo4j.io/v2beta1/organizations/.../agents/.../invoke`
+   - **Client ID** and **Client Secret** - used for OAuth2 authentication
 
 ---
 
-## Step 3 — Configure the bot
+## Step 3 - Configure the bot
 
 ```bash
 git clone https://github.com/neo4j-field/neo4j-slack-bot
@@ -131,7 +131,7 @@ NEO4J_CLIENT_SECRET=...
 
 ---
 
-## Step 4 — Run the bot
+## Step 4 - Run the bot
 
 ```bash
 python -m venv .venv
@@ -143,7 +143,7 @@ python app.py
 # Neo4j Slack Bot is running! Press Ctrl+C to stop.
 ```
 
-The bot uses Socket Mode — no public URL or ngrok needed.
+The bot uses Socket Mode - no public URL or ngrok needed.
 
 ---
 
